@@ -12,7 +12,9 @@ One image that sums up the world's news of Friday 4 December 2026, as a
 newspaper front page. `main.py` (Python 3.13, standard library only) draws
 the page pixel by pixel with a hand-written 5x7 bitmap font and writes it
 to `/output/entry.png`. No network, deterministic — every run writes the
-same bytes.
+same bytes. Second edition: redesigned layout (inverted masthead bar,
+stat rail, three columns, pull-number band) and a redrawn lowercase "g"
+so it no longer reads as "9".
 
 ![The World — 4 December 2026](news.png)
 
